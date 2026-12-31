@@ -1,3 +1,3 @@
-gcc server.c -o server
+gcc server.c -o bin/server
 
 ./server
